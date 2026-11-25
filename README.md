@@ -99,5 +99,5 @@ done
 
 for f in "$INPUT_DIR"/*.q14_len200.fastq; do
     sample=$(basename "$f" .q14_len200.fastq)
-    IRMA FLU-minion "$f" "$OUTPUT_DIR/${sample}_IRMA"
+    IRMA FLU "$f" "$OUTPUT_DIR/${sample}_IRMA"
 done
